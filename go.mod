@@ -1,11 +1,11 @@
 module github.com/libercapital/document-translator-go
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/shopspring/decimal v1.3.1
 	github.com/stretchr/testify v1.8.4
-	golang.org/x/text v0.14.0
+	golang.org/x/text v0.39.0
 )
 
 require (
